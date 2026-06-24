@@ -1,0 +1,327 @@
+/* ============================================
+   iOS 26 风格 - 透明玻璃拟态按钮样式
+   Glassmorphism Button Styles
+   ============================================ */
+
+/* 基础玻璃按钮样式 */
+.glass-btn {
+    position: relative;
+    padding: 12px 28px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow:
+            0 8px 32px rgba(0, 0, 0, 0.1),
+            inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    overflow: hidden;
+}
+
+.glass-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+            90deg,
+            transparent,
+            rgba(255, 255, 255, 0.2),
+            transparent
+    );
+    transition: left 0.5s ease;
+}
+
+.glass-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+    box-shadow:
+            0 12px 40px rgba(0, 0, 0, 0.15),
+            inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.glass-btn:hover::before {
+    left: 100%;
+}
+
+.glass-btn:active {
+    transform: translateY(0);
+    box-shadow:
+            0 4px 20px rgba(0, 0, 0, 0.1),
+            inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* 主要玻璃按钮（带渐变） */
+.glass-btn-primary {
+    background: linear-gradient(
+            135deg,
+            rgba(102, 126, 234, 0.4),
+            rgba(118, 75, 162, 0.4)
+    );
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    box-shadow:
+            0 8px 32px rgba(102, 126, 234, 0.3),
+            inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.glass-btn-primary:hover {
+    background: linear-gradient(
+            135deg,
+            rgba(102, 126, 234, 0.6),
+            rgba(118, 75, 162, 0.6)
+    );
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow:
+            0 12px 40px rgba(102, 126, 234, 0.4),
+            inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* 次要玻璃按钮 */
+.glass-btn-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.glass-btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* 成功玻璃按钮 */
+.glass-btn-success {
+    background: linear-gradient(
+            135deg,
+            rgba(16, 185, 129, 0.4),
+            rgba(5, 150, 105, 0.4)
+    );
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow:
+            0 8px 32px rgba(16, 185, 129, 0.3),
+            inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.glass-btn-success:hover {
+    background: linear-gradient(
+            135deg,
+            rgba(16, 185, 129, 0.6),
+            rgba(5, 150, 105, 0.6)
+    );
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow:
+            0 12px 40px rgba(16, 185, 129, 0.4),
+            inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* 危险玻璃按钮 */
+.glass-btn-danger {
+    background: linear-gradient(
+            135deg,
+            rgba(239, 68, 68, 0.4),
+            rgba(220, 38, 38, 0.4)
+    );
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow:
+            0 8px 32px rgba(239, 68, 68, 0.3),
+            inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.glass-btn-danger:hover {
+    background: linear-gradient(
+            135deg,
+            rgba(239, 68, 68, 0.6),
+            rgba(220, 38, 38, 0.6)
+    );
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow:
+            0 12px 40px rgba(239, 68, 68, 0.4),
+            inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* 警告玻璃按钮 */
+.glass-btn-warning {
+    background: linear-gradient(
+            135deg,
+            rgba(245, 158, 11, 0.4),
+            rgba(217, 119, 6, 0.4)
+    );
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow:
+            0 8px 32px rgba(245, 158, 11, 0.3),
+            inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.glass-btn-warning:hover {
+    background: linear-gradient(
+            135deg,
+            rgba(245, 158, 11, 0.6),
+            rgba(217, 119, 6, 0.6)
+    );
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow:
+            0 12px 40px rgba(245, 158, 11, 0.4),
+            inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* 禁用状态 */
+.glass-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* 小尺寸玻璃按钮 */
+.glass-btn-sm {
+    padding: 8px 18px;
+    font-size: 14px;
+    border-radius: 12px;
+}
+
+/* 大尺寸玻璃按钮 */
+.glass-btn-lg {
+    padding: 16px 36px;
+    font-size: 18px;
+    border-radius: 20px;
+}
+
+/* 圆形玻璃按钮 */
+.glass-btn-round {
+    border-radius: 50px;
+}
+
+/* 图标玻璃按钮 */
+.glass-btn-icon {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+}
+
+.glass-btn-icon.glass-btn-sm {
+    width: 36px;
+    height: 36px;
+    border-radius: 12px;
+}
+
+.glass-btn-icon.glass-btn-lg {
+    width: 60px;
+    height: 60px;
+    border-radius: 20px;
+}
+
+/* 深色背景上的玻璃按钮优化 */
+.glass-btn-dark-bg {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.glass-btn-dark-bg:hover {
+    background: rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* 浅色背景上的玻璃按钮优化 */
+.glass-btn-light-bg {
+    background: rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: #1e293b;
+    box-shadow:
+            0 8px 32px rgba(0, 0, 0, 0.08),
+            inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.glass-btn-light-bg:hover {
+    background: rgba(255, 255, 255, 0.45);
+    border-color: rgba(255, 255, 255, 0.7);
+    box-shadow:
+            0 12px 40px rgba(0, 0, 0, 0.12),
+            inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+/* 带图标的玻璃按钮 */
+.glass-btn-with-icon {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.glass-btn-with-icon .btn-icon {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.glass-btn-with-icon:hover .btn-icon {
+    transform: scale(1.1);
+}
+
+/* 加载状态的玻璃按钮 */
+.glass-btn-loading {
+    position: relative;
+    color: transparent;
+}
+
+.glass-btn-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .glass-btn {
+        padding: 10px 22px;
+        font-size: 15px;
+    }
+
+    .glass-btn-lg {
+        padding: 14px 30px;
+        font-size: 16px;
+    }
+}
+
+/* 动画效果类 */
+.glass-btn-animate {
+    animation: glassPulse 2s ease-in-out infinite;
+}
+
+@keyframes glassPulse {
+    0%, 100% {
+        box-shadow:
+                0 8px 32px rgba(0, 0, 0, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    }
+    50% {
+        box-shadow:
+                0 12px 40px rgba(0, 0, 0, 0.15),
+                inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    }
+}

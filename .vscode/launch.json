@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Backend: GuangxiTravelApplication",
+      "request": "launch",
+      "mainClass": "com.guangxi.guangxitravel.GuangxiTravelApplication",
+      "projectName": "guangxi-travel",
+      "cwd": "${workspaceFolder}/backend",
+      "env": {
+        "SPRING_PROFILES_ACTIVE": "dev"
+      },
+      "preLaunchTask": "backend: compile"
+    }
+  ]
+}

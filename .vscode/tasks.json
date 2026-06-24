@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "backend: compile",
+      "type": "shell",
+      "command": ".\\mvnw.cmd",
+      "args": [
+        "compile"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\backend"
+      },
+      "problemMatcher": [
+        "$msCompile"
+      ],
+      "group": "build"
+    },
+    {
+      "label": "backend: run",
+      "type": "shell",
+      "command": ".\\mvnw.cmd",
+      "args": [
+        "spring-boot:run",
+        "-Dspring-boot.run.profiles=dev"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\backend"
+      },
+      "problemMatcher": [],
+      "isBackground": false
+    }
+  ]
+}

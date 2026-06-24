@@ -1,0 +1,19 @@
+# Build output and dependencies
+**/node_modules/
+**/dist/
+**/target/
+
+# Runtime logs and crash reports
+*.log
+hs_err_pid*.log
+
+# Local development configuration with secrets
+backend/src/main/resources/application-dev.properties
+
+# IDE state
+.idea/
+**/.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db

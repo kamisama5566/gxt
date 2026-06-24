@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vite *)",
+      "Bash(npm install *)",
+      "Bash(mysql -u root -p1023 guangxi_travel -e \"DESCRIBE post;\")",
+      "Bash(netstat -ano)",
+      "Bash(curl -s \"http://localhost:8080/api/posts?page=1&size=10\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:5173/api/posts?page=1&size=10\")",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(mysql -u root -p1023 guangxi_travel --default-character-set=utf8mb4)",
+      "Bash(mysql -u root -p1023 guangxi_travel --default-character-set=utf8mb4 -e \"SELECT COUNT\\(*\\) AS total_food FROM food; SELECT c.name AS city, COUNT\\(f.id\\) AS food_count FROM city c LEFT JOIN food f ON c.id = f.city_id GROUP BY c.id, c.name ORDER BY c.id;\")",
+      "Bash(mysql -u root -p1023 guangxi_travel --default-character-set=utf8mb4 -e \"SELECT COUNT\\(*\\) AS done FROM food WHERE images IS NOT NULL AND images != '';\")",
+      "Bash(mysql -u root -p1023 guangxi_travel --default-character-set=utf8mb4 -e \"UPDATE hotel SET city_id = 3 WHERE name LIKE '柳州%' OR name LIKE '三江%'; SELECT ROW_COUNT\\(\\) AS fixed;\")",
+      "Bash(mysql -u root -p1023 guangxi_travel --default-character-set=utf8mb4 -e \"SELECT COUNT\\(*\\) AS total FROM hotel; SELECT name, city_id FROM hotel WHERE name LIKE '%柳州%' OR name LIKE '%三江%';\")",
+      "Bash(winget install *)",
+      "Bash(git -C d:/gxTravel add backend/src/main/java/com/guangxi/guangxitravel/service/AIService.java)",
+      "Bash(git -C d:/gxTravel commit -m \"fix: add null guard for imageUrl in identifySpot\\(\\)\")",
+      "Bash(git -C d:/gxTravel add frontend/src/components/FloatingAiAssistant.vue)",
+      "Bash(git -C d:/gxTravel commit -m \"fix: add dragenter/dragleave handlers for drop overlay visibility\")"
+    ]
+  }
+}

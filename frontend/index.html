@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>guangxi-client</title>
+    <!-- 预连接外部 API 域名，减少 TLS 握手延迟 -->
+    <link rel="dns-prefetch" href="//webapi.amap.com">
+    <link rel="dns-prefetch" href="//restapi.amap.com">
+    <link rel="dns-prefetch" href="//dashscope.aliyuncs.com">
+    <link rel="preconnect" href="https://webapi.amap.com" crossorigin>
+    <link rel="preconnect" href="https://restapi.amap.com" crossorigin>
+    <!-- 预加载高德地图 JS SDK，进入景点详情时直接取缓存 -->
+    <link rel="preload" as="script" href="https://webapi.amap.com/maps?v=2.0&key=3ef0aa98a2b094d1a1153f4b365b6fcb">
+  </head>
+  <body>
+    <div id="app"></div>
+    <!-- 提前加载高德地图 SDK -->
+    <script src="https://webapi.amap.com/maps?v=2.0&key=3ef0aa98a2b094d1a1153f4b365b6fcb"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

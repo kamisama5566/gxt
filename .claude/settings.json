@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd d:/gxTravel/frontend && npx vite build *)",
+      "Bash(cd d:/gxTravel/frontend && npm run build *)",
+      "Bash(cd d:/gxTravel/backend && mvn compile *)",
+      "Bash(export JAVA_HOME=*&& cd d:/gxTravel/backend && mvn compile *)",
+      "Bash(start http://localhost:*)",
+      "Bash(curl *)",
+      "Bash(mvn clean *)",
+      "Bash(mvn test *)",
+      "Bash(mvn spring-boot:run *)",
+      "Bash(mvn dependency:tree *)",
+      "Bash(mvn verify *)",
+      "Bash(netstat -ano *)",
+      "Bash(taskkill *)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:localhost)"
+    ]
+  }
+}
